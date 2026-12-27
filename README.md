@@ -1,31 +1,58 @@
 # Library Management System
 
-Beginner-friendly Spring Boot + MySQL + HTML/CSS/JavaScript application.
+A beginner-friendly Library Management System built using Spring Boot, MySQL, HTML, CSS, and JavaScript.
+
+## Features
+- Dashboard with library statistics
+- Add, update, and delete books
+- Student registration
+- Issue books to students
+- Return issued books
+- Track available book copies
+
+## Technologies Used
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- MySQL 8+
+- HTML, CSS, JavaScript
+- Maven
 
 ## Requirements
 - Java 17
 - Maven 3.6+
 - MySQL 8+
-- VS Code (or another IDE)
+- VS Code or another IDE
 
-## Setup
-1. Extract the ZIP.
-2. Open the extracted `library-management-system` folder in VS Code.
+## Setup Instructions
+
+1. Download or clone this repository.
+2. Open the project folder containing `pom.xml` in VS Code.
 3. Start MySQL.
-4. Open `src/main/resources/application.properties` and replace `CHANGE_ME` with your MySQL root password. If your MySQL username is not `root`, update that too.
-5. The app creates the `library_management` database automatically (if the MySQL user has permission).
-6. In the project root terminal run:
-   - Windows PowerShell: `mvnw.cmd spring-boot:run` (if Maven Wrapper exists) or `mvn spring-boot:run`
-7. Open `http://localhost:8080`.
+4. Set your MySQL password as an environment variable.
 
-## First-use workflow
-1. Open Students and register a student with a college ID such as `STU101`.
-2. Open Books and add a book with its quantity.
-3. Open Issue / Return and verify the student ID.
-4. After verification, issue a selected book.
-5. Return it from the Issue Records table. Fine is ₹2 per overdue day.
+For Windows PowerShell:
 
-## Notes
-- Book issue is permitted only when Student ID exists in the database.
-- A student cannot issue the same book twice while its issue status is `ISSUED`.
-- This starter project has no authentication/login security yet; add it before real deployment.
+```powershell
+$env:DB_PASSWORD="your_mysql_password"
+```
+
+5. Run the application:
+
+```powershell
+mvn spring-boot:run
+```
+
+6. Open your browser and visit:
+
+`http://localhost:8080`
+
+## Database
+
+Database name: `library_management`
+
+The database is created automatically if it does not exist and the MySQL user has permission.
+
+## Developer
+
+Library Management System Project
