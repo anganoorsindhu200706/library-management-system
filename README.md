@@ -2,7 +2,16 @@
 
 A beginner-friendly Library Management System built using Spring Boot, MySQL, HTML, CSS, and JavaScript.
 
+## Live Demo
+
+**Live Website:** [Add Your Railway Public URL Here]
+
+**Deployment Platform:** Railway
+
+**Database:** Railway MySQL
+
 ## Features
+
 - Dashboard with library statistics
 - Add, update, and delete books
 - Student registration
@@ -11,6 +20,7 @@ A beginner-friendly Library Management System built using Spring Boot, MySQL, HT
 - Track available book copies
 
 ## Technologies Used
+
 - Java 17
 - Spring Boot
 - Spring Data JPA
@@ -18,7 +28,16 @@ A beginner-friendly Library Management System built using Spring Boot, MySQL, HT
 - HTML, CSS, JavaScript
 - Maven
 
+## Project Highlights
+
+- Full-stack web application using Spring Boot and MySQL.
+- REST APIs for book and student management.
+- Database integration using Spring Data JPA.
+- Online deployment using Railway.
+- Persistent database storage using Railway MySQL.
+
 ## Requirements
+
 - Java 17
 - Maven 3.6+
 - MySQL 8+
@@ -39,19 +58,25 @@ $env:DB_PASSWORD="your_mysql_password"
 
 5. Run the application:
 
-```powershell
+```bash
 mvn spring-boot:run
 ```
 
 6. Open your browser and visit:
 
-`http://localhost:8080`
+```text
+http://localhost:8080
+```
 
 ## Database
 
-Database name: `library_management`
+**Database name:** `library_management`
 
 The database is created automatically if it does not exist and the MySQL user has permission.
+
+## Deployment
+
+This application is deployed using Railway with a Railway MySQL database.
 
 ## Developer
 
